@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IPython checkpoint
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# IDEs
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python packaging
+dist/
+build/
+*.egg-info/
+
+# logs
+*.log
+
+# Sensitive files
+.env
+
+# Notebook outputs (keep the notebook itself)
