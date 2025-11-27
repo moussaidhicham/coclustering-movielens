@@ -31,9 +31,5 @@ pip install -r requirements.txt
 ## Exécution
 Ouvrir le notebook dans Jupyter ou VS Code et exécuter les cellules (ordre top→down).
 
-## Déploiement GitHub
-Par défaut j'utiliserai le nom de repo `coclustering-movielens` (public). Si tu veux un autre nom ou rendre le repo privé, dis-le.
 
----
 
-Si tu veux que je crée le dépôt GitHub pour toi via `gh`, assure-toi d'avoir la CLI GitHub (`gh`) installée et authentifiée localement.
